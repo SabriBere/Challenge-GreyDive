@@ -60,8 +60,8 @@ importers:
         specifier: ^3.0.6
         version: 3.0.6
       web-vitals:
-        specifier: ^5.3.0
-        version: 5.3.0
+        specifier: ^6.2.1
+        version: 6.2.1
     devDependencies:
       '@biomejs/biome':
         specifier: ^2.5.5
@@ -1413,8 +1413,8 @@ packages:
       yaml:
         optional: true
 
-  web-vitals@5.3.0:
-    resolution: {integrity: sha512-q6LWsLatGYZp5VGBIOvbTj6JBV2nOmC8KvWztXBmwJcfFAzhwKwbOxhUH306XY3CcaZDUlSmSuNPBsCn0bFu+g==}
+  web-vitals@6.2.1:
+    resolution: {integrity: sha512-rLcLXA2sx6+9dE88NHFubwTtGxpK4yYBLj6qHPdFoCaLr0cXGb4efOqtKLlm4loGA4OEKHIQKMKzZkKyOh5ctw==}
 
   yallist@3.1.1:
     resolution: {integrity: sha512-a4UGQaWPH59mOXUYnAG2ewncQS4i4F43Tv3JoAM+s2VDAmS9NsK8GpDMLrCHPksFT7h3K6TOoUNn2pb7RoXx4g==}
@@ -2671,7 +2671,7 @@ snapshots:
       '@types/node': 25.9.1
       fsevents: 2.3.3
 
-  web-vitals@5.3.0: {}
+  web-vitals@6.2.1: {}
 
   yallist@3.1.1: {}
 
